@@ -6,14 +6,6 @@ Cette documentation Swagger Mobile regroupe **TOUTES les routes API utilisées d
 
 ## 🔗 Accès à la Documentation
 
-### Production
-```
-https://api.baoubab.space/swagger/mobile
-```
-
-### Développement Local
-```
-http://localhost:3001/swagger/mobile
 ```
 
 ### JSON Spec
