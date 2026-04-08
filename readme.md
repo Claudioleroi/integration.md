@@ -6,7 +6,7 @@ Cette documentation Swagger Mobile regroupe **TOUTES les routes API utilisées d
 
 ## 🔗 Accès à la Documentation
 
-```
+
 
 ### JSON Spec
 ```
