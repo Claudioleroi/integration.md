@@ -4,14 +4,6 @@
 
 Cette documentation Swagger Mobile regroupe **TOUTES les routes API utilisées dans le frontend React** de Baoubab. Elle sert de référence complète pour l'implémentation de l'application mobile.
 
-## 🔗 Accès à la Documentation
-
-
-
-### JSON Spec
-```
-https://api.baoubab.space/swagger-mobile.json
-```
 
 ---
 
